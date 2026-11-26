@@ -440,3 +440,20 @@ body.menu-open .nav__toggle span::after { transform: rotate(-45deg) translateY(-
   .chip--2 { display: none; }
   .chip--1 { top: 4%; left: 2%; }
 }
+
+/* ---------- Fix: Header-Button & Navigation ohne Umbruch ---------- */
+.nav .btn,
+.nav__links a,
+.brand__text {
+  white-space: nowrap;
+}
+
+.nav__actions .btn {
+  padding: 0.68rem 1.3rem;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 1120px) {
+  .nav__links { display: none; }
+  .nav__toggle { display: inline-flex; }
+}
